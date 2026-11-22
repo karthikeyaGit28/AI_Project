@@ -1,0 +1,110 @@
+{
+  "solver": "our hybrid",
+  "algorithm": "memetic search",
+  "solving_stage": "memetic search",
+  "input_file": "algorithm_comparison_memetic_hybrid_all\\4x4\\seed_42\\puzzle.json",
+  "output_file": "my_solution_4x4.json",
+  "board": [
+    [
+      "####",
+      "-\\18",
+      "-\\13",
+      "-\\17"
+    ],
+    [
+      "18\\-",
+      "9",
+      "7",
+      "2"
+    ],
+    [
+      "13\\-",
+      "4",
+      "2",
+      "7"
+    ],
+    [
+      "17\\-",
+      "5",
+      "4",
+      "8"
+    ]
+  ],
+  "solution": [
+    [
+      9,
+      7,
+      2
+    ],
+    [
+      4,
+      2,
+      7
+    ],
+    [
+      5,
+      4,
+      8
+    ]
+  ],
+  "solved_grid": [
+    [
+      "#",
+      {
+        "down": 18
+      },
+      {
+        "down": 13
+      },
+      {
+        "down": 17
+      }
+    ],
+    [
+      {
+        "across": 18
+      },
+      9,
+      7,
+      2
+    ],
+    [
+      {
+        "across": 13
+      },
+      4,
+      2,
+      7
+    ],
+    [
+      {
+        "across": 17
+      },
+      5,
+      4,
+      8
+    ]
+  ],
+  "metrics": {
+    "execution_time_seconds": 0.00606,
+    "backtracking_count": 0,
+    "genetic_fitness_evaluations": 0,
+    "solution_valid": true,
+    "white_cells_solved": 9,
+    "white_cells_total": 9,
+    "solution_validity_rate_percent": 100.0,
+    "memetic_time_seconds": 0.001444,
+    "fallback_time_seconds": 0.0,
+    "generations_evaluated": 0,
+    "best_memetic_fitness": 0,
+    "memetic_stop_reason": "solved_by_local_search",
+    "memetic_restarts": 0,
+    "local_search_calls": 1,
+    "local_search_steps": 2,
+    "local_search_neighbours": 82,
+    "local_search_improving_moves": 2,
+    "local_search_sideways_moves": 0,
+    "local_search_fitness_reduction": 38,
+    "local_search_time_seconds": 0.000234
+  }
+}

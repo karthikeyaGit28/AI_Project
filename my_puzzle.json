@@ -1,0 +1,178 @@
+{
+  "format": "kakuro-grid-v1",
+  "generator": "rectangular-bands-v1",
+  "dimension_convention": "full board including top and left clue borders",
+  "rows": 10,
+  "columns": 10,
+  "seed": 482769054,
+  "grid": [
+    [
+      "#",
+      "#",
+      "#",
+      {
+        "down": 15
+      },
+      {
+        "down": 27
+      },
+      {
+        "down": 45
+      },
+      {
+        "down": 45
+      },
+      {
+        "down": 45
+      },
+      {
+        "down": 15
+      },
+      {
+        "down": 5
+      }
+    ],
+    [
+      "#",
+      "#",
+      {
+        "across": 33
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "#",
+      {
+        "down": 28
+      },
+      {
+        "across": 30,
+        "down": 35
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "across": 30
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "#",
+      "#"
+    ],
+    [
+      {
+        "across": 39
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "down": 21
+      },
+      {
+        "down": 28
+      }
+    ],
+    [
+      {
+        "across": 11
+      },
+      null,
+      null,
+      "#",
+      {
+        "across": 23
+      },
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "across": 11
+      },
+      null,
+      null,
+      "#",
+      {
+        "across": 26
+      },
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "across": 8
+      },
+      null,
+      null,
+      {
+        "down": 15
+      },
+      {
+        "across": 28,
+        "down": 5
+      },
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "across": 45
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "across": 45
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ]
+}
